@@ -1,0 +1,7 @@
+VOLT Guitar Studio
+NAM WebAssembly engine: tone-3000/neural-amp-modeler-wasm, MIT License.
+Based on Steve Atkinson's NeuralAmpModelerCore. See NAM-LICENSE.txt.
+Included AC10, Deluxe, Celestion IR and guitar demo are public examples from:
+https://github.com/tone-3000/neural-amp-modeler-wasm/tree/main/ui/public
+Preset names refer to VOLT effect configurations, not additional neural captures.
+No TONE3000 account, API access or affiliation is implied.
